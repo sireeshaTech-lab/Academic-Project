@@ -1,0 +1,48 @@
+Sireesha-Portfolio/
+│
+├── README.md              # Overview of the project
+├── VCO_Project/
+│   ├── circuits/          # DSCH & MICROWIND design files
+│   ├── layouts/           # Layout screenshots/images
+│   ├── simulations/       # Simulation screenshots/results
+│   ├── src/               # Any Verilog/VHDL/Spice code if available
+│   └── report/            
+│       └── VCO_Report.pdf # Your current paper converted to PDF
+└── LICENSE                # Optional license
+# Low-Power and High-Stability Voltage-Controlled Oscillators for PLL-Based Systems
+
+## Overview
+This project focuses on the design and simulation of different Voltage-Controlled Oscillator (VCO) topologies, including:
+- Ring VCO
+- Current Starved Ring VCO (CSRVCO)
+- 5-Stage CSRVCO
+- 5-Stage CSRVCO with Transistors as Resistors
+
+The aim is to improve **power efficiency** and **frequency stability** in PLL-based high-speed communication systems.
+
+## Tools Used
+- **DSCH** – For circuit simulation
+- **MICROWIND** – For layout design
+- **MOSFET-based Circuit Implementation**
+
+## Key Results
+| Circuit Type | Power Consumption (mW) |
+|--------------|------------------------|
+| VCO          | 0.112                  |
+| CSRVCO       | 0.102                  |
+| 5-Stage CSRVCO | 0.101                |
+| 5-Stage CSRVCO (Transistor as Resistor) | 0.100 |
+
+## Features
+- Reduced power consumption
+- Enhanced frequency stability
+- Suitable for high-speed communication
+
+## Repository Structure
+
+## Author
+**Sireesha Nelaturu**
+B.Tech, Electronics and Communication Engineering  
+Mohan Babu University (Erstwhile Sree Vidyanikethan Engineering College)  
+Email: [sirinelaturu@gmail.com](mailto:sirinelaturu@gmail.com)  
+LinkedIn: [linkedin.com/in/sireesha-nelaturu](https://www.linkedin.com/in/sireesha-nelaturu)
